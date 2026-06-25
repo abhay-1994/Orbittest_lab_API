@@ -1,0 +1,24 @@
+[
+  {
+    "id": "env-local",
+    "name": "Local",
+    "variables": []
+  },
+  {
+    "id": "env-7ff799f3-6f84-41ae-a1a1-92ba53889a0c",
+    "name": "Dev",
+    "variables": []
+  },
+  {
+    "id": "env-d3efc444-f6d4-4d20-b09c-684739930bab",
+    "name": "QA",
+    "variables": [
+      {
+        "enabled": true,
+        "id": "row-17fada89-50a7-4b3d-9062-2a2aae28b41b",
+        "key": "",
+        "value": ""
+      }
+    ]
+  }
+]

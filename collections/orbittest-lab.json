@@ -1,0 +1,269 @@
+{
+  "id": "col-starter",
+  "name": "Orbittest Lab",
+  "requests": [
+    {
+      "auth": {
+        "addTo": "header",
+        "oauth2": {
+          "addTo": "header",
+          "clientAuth": "body",
+          "grant": "authorization_code",
+          "usePkce": true
+        },
+        "type": "none"
+      },
+      "body": "",
+      "bodyType": "json",
+      "folder": "",
+      "formData": [],
+      "formRows": [],
+      "graphql": {
+        "query": "",
+        "variables": ""
+      },
+      "headers": [
+        {
+          "enabled": true,
+          "id": "h-accept",
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "id": "req-health",
+      "method": "GET",
+      "name": "Health Check",
+      "notes": "Starter request for testing Orbittest.",
+      "preRequestScript": "ot.setVar(\"token\", \"my-secret-token\");\n\not.setVar(\"ts\", ot.timestamp());",
+      "query": [],
+      "settings": {
+        "followRedirects": true,
+        "timeoutMs": 60000
+      },
+      "testScript": "ot.test(\"status is 200\", () => {\n  ot.expect(ot.response.status).toBe(200);\n});\n\n",
+      "url": "{{baseUrl}}/users/1"
+    },
+    {
+      "auth": {
+        "addTo": "header",
+        "type": "none"
+      },
+      "body": "",
+      "bodyType": "json",
+      "folder": "",
+      "formRows": [],
+      "graphql": {
+        "query": "",
+        "variables": ""
+      },
+      "headers": [
+        {
+          "enabled": true,
+          "id": "h-d60cc2a8-5bc4-4ef0-906b-5cde57670182",
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "id": "req-9ae68f4d-ff80-4814-a909-126d1a32f14c",
+      "method": "GET",
+      "name": "New Request",
+      "preRequestScript": "",
+      "query": [],
+      "settings": {
+        "followRedirects": true,
+        "timeoutMs": 60000
+      },
+      "testScript": "ot.test(\"status is 200\", () => {\n  ot.expect(ot.response.status).toBe(201);\n});",
+      "url": "http://49.249.29.4:8091/projects"
+    },
+    {
+      "auth": {
+        "addTo": "header",
+        "type": "none"
+      },
+      "body": "",
+      "bodyType": "none",
+      "folder": "",
+      "formRows": [],
+      "graphql": {
+        "query": "",
+        "variables": ""
+      },
+      "headers": [
+        {
+          "enabled": true,
+          "id": "h-57b58709-1d72-4cff-8636-21acebd16930",
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "id": "req-6b43e1c2-a644-48ca-9c8c-cfb56f382ff6",
+      "method": "GET",
+      "name": "New Request",
+      "preRequestScript": "",
+      "query": [],
+      "settings": {
+        "followRedirects": true,
+        "timeoutMs": 60000
+      },
+      "testScript": "",
+      "url": "https://jsonplaceholder.typicode.com/posts/1"
+    },
+    {
+      "auth": {
+        "addTo": "header",
+        "type": "none"
+      },
+      "body": "{\"username\":\"rmgyantra\",\"password\":\"rmgy@9999\"}",
+      "bodyType": "json",
+      "folder": "",
+      "formRows": [],
+      "graphql": {
+        "query": "",
+        "variables": ""
+      },
+      "headers": [
+        {
+          "enabled": true,
+          "id": "hdr-47e325af-bce9-45ac-b463-31abe8fafb13",
+          "key": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-23b67f8f-2a81-49b4-a017-adf41776bb7e",
+          "key": "accept",
+          "value": "application/json, text/plain, */*"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-076f8107-95e6-4f5e-989d-cc4d1516c71a",
+          "key": "content-type",
+          "value": "application/json"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-fd74ed44-ac6d-485e-b476-2303fe4b5e13",
+          "key": "origin",
+          "value": "http://49.249.29.4:8091"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-6715b4b1-9c97-40f5-989c-94d2a8cf9347",
+          "key": "referer",
+          "value": "http://49.249.29.4:8091/"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-cc83358f-da66-4d99-9853-f82a0a168c84",
+          "key": "accept-encoding",
+          "value": "gzip, deflate"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-26224754-84b0-49ee-9fe6-40c91d964cec",
+          "key": "accept-language",
+          "value": "en-GB,en-US;q=0.9,en;q=0.8"
+        }
+      ],
+      "id": "req-9b66a0fb-f15c-41b7-9d2d-94324c05d559",
+      "method": "POST",
+      "name": "POST 49.249.29.4:8091",
+      "preRequestScript": "",
+      "query": [],
+      "settings": {
+        "followRedirects": true,
+        "insecureTLS": false,
+        "timeoutMs": 60000
+      },
+      "testScript": "",
+      "url": "http://49.249.29.4:8091/login"
+    },
+    {
+      "auth": {
+        "addTo": "header",
+        "type": "none"
+      },
+      "body": "{\"username\":\"rmgyantra\",\"password\":\"rmgy@9999\"}",
+      "bodyType": "json",
+      "folder": "",
+      "formRows": [],
+      "graphql": {
+        "query": "",
+        "variables": ""
+      },
+      "headers": [
+        {
+          "enabled": true,
+          "id": "hdr-876906e8-975a-4c0a-8294-0d85147e36f0",
+          "key": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-63725c44-ce9e-474d-bad4-6dca0cde52d0",
+          "key": "accept",
+          "value": "application/json, text/plain, */*"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-e723ddeb-d100-4b3d-b451-ee794f1e0d6b",
+          "key": "content-type",
+          "value": "application/json"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-8d809a3d-9b20-4797-9025-24e7664fd9d2",
+          "key": "origin",
+          "value": "http://49.249.29.4:8091"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-dd37d29f-954c-4fef-94d8-efee197f5aaf",
+          "key": "referer",
+          "value": "http://49.249.29.4:8091/"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-86db637c-8771-4b27-8ee0-19c2d92b3612",
+          "key": "accept-encoding",
+          "value": "gzip, deflate"
+        },
+        {
+          "enabled": true,
+          "id": "hdr-6f0499d5-f907-43c7-9fe6-a5b4bda48ff9",
+          "key": "accept-language",
+          "value": "en-GB,en-US;q=0.9,en;q=0.8"
+        }
+      ],
+      "id": "req-6fc7a4c5-d527-47ba-83b0-5f485ffee446",
+      "method": "POST",
+      "name": "POST 49.249.29.4:8091",
+      "preRequestScript": "",
+      "query": [],
+      "settings": {
+        "followRedirects": true,
+        "insecureTLS": false,
+        "timeoutMs": 60000
+      },
+      "testScript": "",
+      "url": "http://49.249.29.4:8091/login"
+    }
+  ],
+  "runConfig": {
+    "delayMs": 0,
+    "disabledRequestIds": [],
+    "iterations": 1,
+    "keepVariables": true,
+    "requestOrder": [
+      "req-health",
+      "req-9ae68f4d-ff80-4814-a909-126d1a32f14c",
+      "req-6b43e1c2-a644-48ca-9c8c-cfb56f382ff6",
+      "req-2b11fa78-ac7c-4ac1-afce-0ec7b2ecc00c",
+      "req-9bbdd01f-616d-4316-b238-c011e9a67bfc"
+    ],
+    "saveResponses": true,
+    "stopOnFailure": false
+  },
+  "variables": []
+}
