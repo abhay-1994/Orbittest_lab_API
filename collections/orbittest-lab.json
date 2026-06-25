@@ -1,5 +1,5 @@
 {
-  "id": "col-starter",
+  "id": "6ad53057-fbd3-4b5e-b8f6-1318029af813",
   "name": "Orbittest Lab",
   "requests": [
     {
@@ -250,20 +250,5 @@
       "url": "http://49.249.29.4:8091/login"
     }
   ],
-  "runConfig": {
-    "delayMs": 0,
-    "disabledRequestIds": [],
-    "iterations": 1,
-    "keepVariables": true,
-    "requestOrder": [
-      "req-health",
-      "req-9ae68f4d-ff80-4814-a909-126d1a32f14c",
-      "req-6b43e1c2-a644-48ca-9c8c-cfb56f382ff6",
-      "req-2b11fa78-ac7c-4ac1-afce-0ec7b2ecc00c",
-      "req-9bbdd01f-616d-4316-b238-c011e9a67bfc"
-    ],
-    "saveResponses": true,
-    "stopOnFailure": false
-  },
   "variables": []
 }

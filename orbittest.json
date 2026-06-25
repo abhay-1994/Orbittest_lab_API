@@ -2,16 +2,12 @@
   "activeEnvironmentId": "",
   "collections": [
     {
-      "file": "collections/orbittest-lab.json",
-      "name": "Orbittest Lab"
-    },
-    {
       "file": "collections/hello.json",
       "name": "Hello"
     },
     {
-      "file": "collections/new-collection.json",
-      "name": "New Collection"
+      "file": "collections/orbittest-lab.json",
+      "name": "Orbittest Lab"
     }
   ],
   "version": 2
